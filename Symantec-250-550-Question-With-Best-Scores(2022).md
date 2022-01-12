@@ -16,18 +16,15 @@
 
 <p style="text-align: justify;">BrainDumps2Go valid Administration of Symantec Endpoint Security - R1 250-550 dumps is a complete package for the 250-550 test preparation. This is why BrainDumps2Go also offers you Symantec Administration of Symantec Endpoint Security - R1 practice test to assess your preparation before taking the Symantec 250-550 actual exam. Two versions of the Symantec Certified Specialist 250-550 practice exam are available at BrainDumps2Go; desktop 250-550 practice test software and Administration of Symantec Endpoint Security - R1 250-550 web-based practice test. Both practice exams have similar features. Check out features of BrainDumps2Go Symantec Certified Specialist 250-550 practice exams:</p>
 
-<ul>
-	<li>
-	<h4 style="text-align: justify;"><span style="color:#f1c40f;"><strong><span style="background-color:#000000;">Symantec 250-550 Desktop Practice Exam Software:</span></strong></span></h4>
+
+<h4 style="text-align: justify;"><span style="color:#f1c40f;"><strong><span style="background-color:#000000;">Symantec 250-550 Desktop Practice Exam Software:</span></strong></span></h4>
 
 	<p style="text-align: justify;">The 250-550 practice exam software can be installed on all Windows-based personal computers. Once the license of the product is verified, you don’t need the internet to attempt the Administration of Symantec Endpoint Security - R1 250-550 practice exam. Moreover, the Symantec Certified Specialist practice test software allows adjusting time and questions types of the 250-550 practice test.</p>
-	</li>
-	<li>
-	<h4 style="text-align: justify;"><span style="color:#f1c40f;"><strong><span style="background-color:#000000;">Web-Based Symantec 250-550 Practice Test:</span></strong></span></h4>
+	
+<h4 style="text-align: justify;"><span style="color:#f1c40f;"><strong><span style="background-color:#000000;">Web-Based Symantec 250-550 Practice Test:</span></strong></span></h4>
 
 	<p style="text-align: justify;">Since this Symantec 250-550 practice exam is compatible with Chrome, Opera, Safari, Firefox, and Internet Explorer. You can attempt the Symantec 250-550 practice test without additional plugins or software installation. Browser-based Symantec Certified Specialist 250-550 practice test can be taken with Mac, Linux, iOS, and other major operating systems.</p>
-	</li>
-</ul>
+
 
 <p style="margin: 0in 8pt; text-align: center;"><span style="margin-bottom:.0001pt;margin:0in 8pt;text-align:justify;"><span style="color:#ffffff;"><strong><span style="background-color:#000000;">For More Details Visit Here:</span></strong></span> <strong><a href="https://www.braindumps2go.com/symantec/250-550-exam-dumps">https://www.braindumps2go.com/symantec/250-550-exam-dumps</a></strong></span></p>
 
